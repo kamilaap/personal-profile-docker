@@ -1,0 +1,167 @@
+/* RESET CSS */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #dbeafe 0%, #e9d5ff 50%, #fce7f3 100%);
+    color: #4b5563;
+    line-height: 1.6;
+    padding: 30px 15px;
+    min-height: 100vh;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+/* HEADER PROFIL */
+.profile-header {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(120, 130, 180, 0.12);
+    margin-bottom: 20px;
+}
+
+/* AVATAR */
+.avatar {
+    height: 110px;
+    width: 110px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 15px;
+    border: 4px solid #c4b5fd;
+    background: #ffffff;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* NAMA */
+.profile-header h1 {
+    font-size: 26px;
+    color: #6d5b9b;
+    margin-bottom: 5px;
+}
+
+/* SUBTITLE */
+.subtitle {
+    color: #8b829e;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+/* BADGE */
+.badge {
+    display: inline-block;
+    background: #fce7f3;
+    color: #be6b91;
+    border: 1px solid #fbcfe8;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+/* CARD */
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-bottom: 18px;
+    box-shadow: 0 6px 18px rgba(120, 130, 180, 0.10);
+}
+
+/* JUDUL CARD */
+.card h2 {
+    font-size: 18px;
+    color: #7c6aa6;
+    border-bottom: 2px solid #ede9fe;
+    padding-bottom: 8px;
+    margin-bottom: 14px;
+}
+
+/* SKILLS */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* SKILL TAG */
+.skill-tag {
+    background: #e0e7ff;
+    color: #625b9b;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 600;
+}
+
+/* PROJECT LIST */
+.project-list {
+    list-style-position: inside;
+}
+
+.project-list li {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+.profile-footer {
+    text-align: center;
+    color: #6d5b9b;
+    font-size: 13.5px;
+    margin-top: 20px;
+}
+
+.profile-footer a {
+    color: #a16eaa;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.profile-footer a:hover {
+    color: #d17ca5;
+    text-decoration: underline;
+}
+
+/* COPYRIGHT */
+.copyright {
+    opacity: 0.85;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .profile-header {
+        padding: 25px 15px;
+    }
+
+    .profile-header h1 {
+        font-size: 21px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
